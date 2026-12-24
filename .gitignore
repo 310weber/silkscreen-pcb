@@ -17,6 +17,7 @@ _autosave-*
 \#auto_saved_files\#
 *.bak
 *-bak
+.history/
 
 # The release upload files in production/ (gerber zip, jlc_bom.csv, bom.csv, positions.csv, designators.csv,
 # netlist.ipc) ARE tracked: they are the Fabrication Toolkit output for the current board.
