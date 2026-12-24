@@ -78,19 +78,11 @@
       ],
       "drc_exclusions": [
         [
-          "track_dangling|50700000|144000000|e7fffa3d-000f-4576-b0bc-c279f8bbca93|00000000-0000-0000-0000-000000000000",
+          "duplicate_footprints|102500000|142000000|b05852ad-295e-4c6a-90d6-6fe3fde39c29|896fa284-deaa-43c5-ae0f-b4cc2eff1bf0",
           ""
         ],
         [
-          "track_dangling|62711462|143800000|92facd81-8ef1-4968-a155-0af1f2955cb4|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "track_dangling|75711462|143800000|a7830018-beba-4012-90b9-c523fa82a496|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "track_dangling|87711462|143900000|cd7e7a43-dc6e-451b-9ba3-a1a07f29f94d|00000000-0000-0000-0000-000000000000",
+          "duplicate_footprints|50000000|142000000|2fc61bc1-c7ed-43a7-a00a-97771ed4e969|065f19cb-e72d-47c7-8981-79997e5431cf",
           ""
         ]
       ],
@@ -187,7 +179,7 @@
           "td_onpthpad": true,
           "td_onroundshapesonly": false,
           "td_onsmdpad": true,
-          "td_ontrackend": false,
+          "td_ontrackend": true,
           "td_onvia": true
         }
       ],
@@ -219,7 +211,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
+          "td_enabled": true,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -655,11 +647,14 @@
       "duplicate_sheet_names": "error",
       "endpoint_off_grid": "warning",
       "extra_units": "error",
+      "field_name_whitespace": "warning",
       "footprint_filter": "warning",
       "footprint_link_issues": "warning",
       "four_way_junction": "warning",
       "global_label_dangling": "warning",
+      "ground_pin_not_ground": "warning",
       "hier_label_mismatch": "error",
+      "isolated_pin_label": "warning",
       "label_dangling": "error",
       "label_multiple_wires": "warning",
       "lib_symbol_issues": "warning",
@@ -677,11 +672,13 @@
       "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
       "simulation_model_issue": "warning",
       "single_global_label": "warning",
+      "stacked_pin_name": "warning",
       "unannotated": "error",
       "unconnected_wire_endpoint": "warning",
       "undefined_netclass": "error",
@@ -834,6 +831,10 @@
   },
   "schematic": {
     "annotate_start_num": 0,
+    "annotation": {
+      "method": 0,
+      "sort_order": 0
+    },
     "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
@@ -1015,6 +1016,7 @@
       "default_line_thickness": 6.0,
       "default_text_size": 50.0,
       "field_names": [],
+      "hop_over_size_choice": 0,
       "intersheets_ref_own_page": false,
       "intersheets_ref_prefix": "",
       "intersheets_ref_short": false,
@@ -1046,6 +1048,7 @@
     },
     "page_layout_descr_file": "",
     "plot_directory": "docs/",
+    "reuse_designators": true,
     "space_save_all_events": true,
     "spice_current_sheet_as_root": false,
     "spice_external_command": "spice \"%I\"",
@@ -1061,7 +1064,9 @@
         "name": "silkscreen_pcb",
         "uuid": "00000000-0000-0000-0000-000000000000"
       }
-    ]
+    ],
+    "used_designators": "",
+    "variants": []
   },
   "sheets": [
     [
