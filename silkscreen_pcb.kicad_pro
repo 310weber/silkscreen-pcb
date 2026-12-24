@@ -62,7 +62,7 @@
           "hatch_thickness": 1.0,
           "min_clearance": 0.1,
           "min_island_area": 10.0,
-          "min_thickness": 0.25,
+          "min_thickness": 0.1,
           "pad_connection": 1,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
@@ -78,11 +78,115 @@
       ],
       "drc_exclusions": [
         [
-          "duplicate_footprints|102500000|142000000|b05852ad-295e-4c6a-90d6-6fe3fde39c29|896fa284-deaa-43c5-ae0f-b4cc2eff1bf0",
+          "mirrored_text_on_front_layer|83900000|61600000|c974b380-e761-4cf5-adb4-3b9f07900b39|00000000-0000-0000-0000-000000000000",
           ""
         ],
         [
-          "duplicate_footprints|50000000|142000000|2fc61bc1-c7ed-43a7-a00a-97771ed4e969|065f19cb-e72d-47c7-8981-79997e5431cf",
+          "silk_over_copper|100087500|61374600|8d49a030-2c8b-4009-98ee-0156e76cc20e|87332619-7d35-4317-94a9-f1293b617b31",
+          ""
+        ],
+        [
+          "silk_over_copper|102237462|69720412|6912338e-7e18-46bf-9b87-6570219cf1f8|44307afb-b22b-4322-b6a0-187762fed73f",
+          ""
+        ],
+        [
+          "silk_over_copper|59945000|73400000|2eafb135-c414-47e6-9be4-82667ad8c746|1b01d162-244d-4053-a99d-da4c5aeba37f",
+          ""
+        ],
+        [
+          "silk_over_copper|61346755|73400125|2b4071b9-2af2-49d9-ab65-56e9f7a56648|1b01d162-244d-4053-a99d-da4c5aeba37f",
+          ""
+        ],
+        [
+          "silk_over_copper|66487462|126280000|14977d1e-529d-4524-982c-f1af792d7032|34693211-2d69-4d2f-aa8f-52f8f09f96a7",
+          ""
+        ],
+        [
+          "silk_over_copper|67257462|127550000|59075856-333c-41a9-9251-45744d734d37|34693211-2d69-4d2f-aa8f-52f8f09f96a7",
+          ""
+        ],
+        [
+          "silk_over_copper|67750000|73175000|8be138a6-0174-4bf7-b705-6f24b787155a|d25ab265-9c9b-4aa8-9d22-d9eb3c5a2bff",
+          ""
+        ],
+        [
+          "silk_over_copper|69200000|117600000|d7b063a8-5e17-4a6d-abc1-8a1df4763be4|ac0364e0-facd-41e6-91aa-8e2377d5be31",
+          ""
+        ],
+        [
+          "silk_over_copper|72979053|117600000|d7b063a8-5e17-4a6d-abc1-8a1df4763be4|1c5f98c6-cda7-4fa2-839b-3f670259096b",
+          ""
+        ],
+        [
+          "silk_over_copper|78354053|117600000|d7b063a8-5e17-4a6d-abc1-8a1df4763be4|860d262c-7d5b-41b5-9db0-fa5d991110d2",
+          ""
+        ],
+        [
+          "silk_over_copper|79717462|127550000|59075856-333c-41a9-9251-45744d734d37|0488ae50-be52-46cd-b9a9-1a4bb1f150df",
+          ""
+        ],
+        [
+          "silk_over_copper|80487462|126280000|3bfa97b2-2dbf-4b78-8751-e2b46ecb009b|0488ae50-be52-46cd-b9a9-1a4bb1f150df",
+          ""
+        ],
+        [
+          "silk_over_copper|94241117|52500000|aba772c3-3172-4976-9a5a-36ce4810147a|efa4dff7-8b8c-4957-b4e1-4882c76afcee",
+          ""
+        ],
+        [
+          "silk_over_copper|94324664|53469562|aba772c3-3172-4976-9a5a-36ce4810147a|ad56b008-a1ca-4563-a96c-986a3f1e6ddc",
+          ""
+        ],
+        [
+          "silk_over_copper|98337500|61374600|8d49a030-2c8b-4009-98ee-0156e76cc20e|4586dfc1-bdef-4548-abc0-8e184ee99ebd",
+          ""
+        ],
+        [
+          "silk_over_copper|98987462|69720412|6912338e-7e18-46bf-9b87-6570219cf1f8|50e6e066-0d13-4286-afb2-88f007cdb315",
+          ""
+        ],
+        [
+          "silk_over_copper|99173086|58250000|aba772c3-3172-4976-9a5a-36ce4810147a|cf8f2cba-6ce0-44ef-a84b-8883128ca5a5",
+          ""
+        ],
+        [
+          "silk_overlap|106136312|62125400|6912338e-7e18-46bf-9b87-6570219cf1f8|c974b380-e761-4cf5-adb4-3b9f07900b39",
+          ""
+        ],
+        [
+          "silk_overlap|92953084|44016250|b49d92c1-b3e3-4061-ae58-6f329cd716fc|e42efeab-9b6a-4337-93a7-72a6b442ce7c",
+          ""
+        ],
+        [
+          "silk_overlap|99173086|55774604|aba772c3-3172-4976-9a5a-36ce4810147a|d93386c7-b412-4e68-8888-d977c9df4f7d",
+          ""
+        ],
+        [
+          "starved_thermal|102835000|112020000|278dd5dd-46fb-4ce7-85f2-7726b1aacaf8|d072d77c-76e5-492f-bbe3-adafc4ba7cf9|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|85024962|119500000|278dd5dd-46fb-4ce7-85f2-7726b1aacaf8|b3a9c651-1c80-472d-a871-061d8adeb4bb|B.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|95661035|47268246|278dd5dd-46fb-4ce7-85f2-7726b1aacaf8|a54928d3-9e37-4a44-af9f-47a2742d25be|B.Cu",
+          ""
+        ],
+        [
+          "track_dangling|50700000|144000000|e7fffa3d-000f-4576-b0bc-c279f8bbca93|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "track_dangling|62711462|143800000|92facd81-8ef1-4968-a155-0af1f2955cb4|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "track_dangling|75711462|143800000|a7830018-beba-4012-90b9-c523fa82a496|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "track_dangling|87711462|143900000|cd7e7a43-dc6e-451b-9ba3-a1a07f29f94d|00000000-0000-0000-0000-000000000000",
           ""
         ]
       ],
@@ -129,7 +233,7 @@
         "padstack": "warning",
         "pth_inside_courtyard": "ignore",
         "shorting_items": "error",
-        "silk_edge_clearance": "warning",
+        "silk_edge_clearance": "ignore",
         "silk_over_copper": "warning",
         "silk_overlap": "warning",
         "skew_out_of_range": "error",
